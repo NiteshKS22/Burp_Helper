@@ -4,13 +4,6 @@
 # Developed by: Nitesh Kumar
 # Single-file Burp Extension  |  Jython 2.7.x
 # ============================================================
-# Load:
-#   Burp Suite > Extensions > Add > Extension Type: Python
-# Requires:
-#   Jython standalone 2.7.x
-# IMPORTANT:
-#   Do NOT name this file burp.py
-# ============================================================
 
 from burp import IBurpExtender, ITab, IContextMenuFactory, IProxyListener, IHttpListener
 
